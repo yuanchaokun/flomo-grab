@@ -1,0 +1,15 @@
+{
+  "name": "flomo-grab",
+  "metadata": {
+    "description": "Reverse-engineer flomo's internal API to export all notes as Markdown — bypasses MAX subscription paywall"
+  },
+  "plugins": [
+    {
+      "name": "flomo-grab",
+      "description": "Sync flomo notes to local Obsidian vault as monthly Markdown files via reverse-engineered internal API",
+      "source": "./",
+      "category": "productivity",
+      "tags": ["flomo", "export", "obsidian", "markdown", "reverse-engineering", "note-sync"]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "flomo-grab",
+  "description": "Reverse-engineer flomo's internal API to export all notes as Markdown — no MAX subscription needed / 逆向 flomo 内部 API，免费全量导出笔记为 Markdown",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["flomo", "export", "obsidian", "markdown", "reverse-engineering", "note-sync"],
+  "skills": "./"
+}
